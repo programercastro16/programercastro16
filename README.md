@@ -24,9 +24,9 @@
 <div align="center">
   <img src="https://skillicons.dev/icons?i=java,js,ts,python,cs,php,html,css" />
   <br>
-  <img src="https://skillicons.dev/icons?i=angular,nestjs,laravel,dotnet,mysql,postgres" />
+  <img src="https://skillicons.dev/icons?i=react,angular,nestjs,laravel,dotnet,bootstrap,mysql,postgres" />
   <br>
-  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,postman,aws" />
+  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github,postman,aws" />
   <br>
   <img src="https://skillicons.dev/icons?i=gemini,claude,copilot,chatgpt" />
 </div>
