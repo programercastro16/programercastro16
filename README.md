@@ -22,7 +22,7 @@
 <h2 align="left">🛠️ Tech Stack</h2>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,python,html,css,git,cs,mysql,dotnet" />
+  <img src="https://skillicons.dev/icons?i=java,js,python,html,css,git,cs,mysql,dotnet,vscode,visualstudio,postman,postgres,aws,gemini,claude,copilot,chatgpt" />
 </div>
 
 ---
